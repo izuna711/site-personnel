@@ -127,8 +127,8 @@ nav li {
     margin: 5px;
 }
 
-nav li::marker {
-    content: "";
+nav ul {
+    list-style-type: none;
 }
 
 
